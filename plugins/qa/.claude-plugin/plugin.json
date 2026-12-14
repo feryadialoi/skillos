@@ -1,0 +1,9 @@
+{
+  "name": "qa",
+  "description": "QA testing: the data feature checklist, end-to-end runs against real services, and test rounds that end with every finding fixed. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

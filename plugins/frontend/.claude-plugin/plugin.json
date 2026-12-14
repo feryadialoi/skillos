@@ -1,0 +1,9 @@
+{
+  "name": "frontend",
+  "description": "Frontend coding and design taste: live views that update in place, honest pagination and errors, and the taste check before anything is shown. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

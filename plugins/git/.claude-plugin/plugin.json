@@ -1,0 +1,9 @@
+{
+  "name": "git",
+  "description": "Git work: safe commits with a staged-diff check, a fresh start across every repo, and stacked branches merged in order. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

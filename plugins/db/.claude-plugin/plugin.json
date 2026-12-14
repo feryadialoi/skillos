@@ -1,0 +1,9 @@
+{
+  "name": "db",
+  "description": "Database design: schemas, migrations, soft delete that reaches every reader, versioned rows, audit tables. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

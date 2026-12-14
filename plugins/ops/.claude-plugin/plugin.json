@@ -1,0 +1,9 @@
+{
+  "name": "ops",
+  "description": "Operations: deploys from a clean pinned commit with backups, migrations, client regeneration, process restart that takes, and a smoke test. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

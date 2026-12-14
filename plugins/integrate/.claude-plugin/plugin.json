@@ -1,0 +1,9 @@
+{
+  "name": "integrate",
+  "description": "Integrations: third-party APIs and devices checked against live responses, single-login platforms, and LLM or ASR features probed and calibrated on the real model. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

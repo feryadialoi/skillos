@@ -1,0 +1,64 @@
+{
+  "name": "skillos",
+  "owner": {
+    "name": "feryadialoi"
+  },
+  "description": "SkillOS: namespaced, composable agent skills built from lessons in FleetOS, MemoryOS, CodeOS and Praja.",
+  "plugins": [
+    {
+      "name": "db",
+      "source": "./plugins/db",
+      "description": "Database design: schemas, migrations, soft delete that reaches every reader, versioned rows, audit tables."
+    },
+    {
+      "name": "backend",
+      "source": "./plugins/backend",
+      "description": "Backend coding: boundary validation, permission on every handler, idempotent writes, events before polling, side effects written down."
+    },
+    {
+      "name": "frontend",
+      "source": "./plugins/frontend",
+      "description": "Frontend coding and design taste: live views that update in place, honest pagination and errors, and the taste check before anything is shown."
+    },
+    {
+      "name": "qa",
+      "source": "./plugins/qa",
+      "description": "QA testing: the data feature checklist, end-to-end runs against real services, and test rounds that end with every finding fixed."
+    },
+    {
+      "name": "pr",
+      "source": "./plugins/pr",
+      "description": "Pull requests: create only when told, describe from the diff (summary, RFC 7230 API spec, database changes, test result), proofread before showing."
+    },
+    {
+      "name": "proof",
+      "source": "./plugins/proof",
+      "description": "Test proof: annotated screenshots and per-role videos from real runs, and the test-scenario report."
+    },
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Development workflow: understand the task and what done means, plan with every detail, act without asking again, and report short with evidence checked now."
+    },
+    {
+      "name": "git",
+      "source": "./plugins/git",
+      "description": "Git work: safe commits with a staged-diff check, a fresh start across every repo, and stacked branches merged in order."
+    },
+    {
+      "name": "ops",
+      "source": "./plugins/ops",
+      "description": "Operations: deploys from a clean pinned commit with backups, migrations, client regeneration, process restart that takes, and a smoke test."
+    },
+    {
+      "name": "integrate",
+      "source": "./plugins/integrate",
+      "description": "Integrations: third-party APIs and devices checked against live responses, single-login platforms, and LLM or ASR features probed and calibrated on the real model."
+    },
+    {
+      "name": "agent",
+      "source": "./plugins/agent",
+      "description": "Agent delegation: worker model tiers, a fresh worker per slice, workers that wait for their own tests, panes in the right session, messages through FleetOS."
+    }
+  ]
+}

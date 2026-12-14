@@ -1,0 +1,9 @@
+{
+  "name": "pr",
+  "description": "Pull requests: create only when told, describe from the diff (summary, RFC 7230 API spec, database changes, test result), proofread before showing. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

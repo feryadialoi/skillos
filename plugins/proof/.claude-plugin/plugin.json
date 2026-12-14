@@ -1,0 +1,9 @@
+{
+  "name": "proof",
+  "description": "Test proof: annotated screenshots and per-role videos from real runs, and the test-scenario report. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

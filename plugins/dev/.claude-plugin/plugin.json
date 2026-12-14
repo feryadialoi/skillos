@@ -1,0 +1,9 @@
+{
+  "name": "dev",
+  "description": "Development workflow: understand the task and what done means, plan with every detail, act without asking again, and report short with evidence checked now. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}

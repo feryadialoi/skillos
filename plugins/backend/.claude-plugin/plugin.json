@@ -1,0 +1,9 @@
+{
+  "name": "backend",
+  "description": "Backend coding: boundary validation, permission on every handler, idempotent writes, events before polling, side effects written down. Part of SkillOS. The version is the git commit, so every change on main is an update.",
+  "author": {
+    "name": "feryadialoi"
+  },
+  "homepage": "https://github.com/feryadialoi/skillos",
+  "license": "MIT"
+}
